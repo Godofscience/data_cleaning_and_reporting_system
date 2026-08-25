@@ -1,0 +1,166 @@
+Client_ID,Company_Name,Service_Type,Project_Budget_USD,Lead_Source,Project_Status
+CID-0001,Company A0,   Web Design  ,17795.0,Referral,Onboarding
+CID-0002,Company B1,WEB DESIGN,2860.0,Conference,Onboarding
+CID-0003,Company C2,Social Media Marketing,7390.0,conference,Stalled
+CID-0004,Company D3,   SEO Optimization  ,23575.0,Organic Search,Completed
+CID-0005,Company E4,SEO Optimization,13964.0,   Conference  ,Completed
+CID-0006,Company F5,SEO Optimization,13284.0,,In Progress
+CID-0007,Company G6,,24118.0,DIRECT,Completed
+CID-0008,Company H7,BRANDING,8265.0,Organic Search,In Progress
+CID-0009,Company I8,Web Design,18850.0,ORGANIC SEARCH,Completed
+CID-0010,Company J9,,6426.0,   LinkedIn  ,Stalled
+CID-0011,Company K10,ppc campaigns,23962.0,LinkedIn,In Progress
+CID-0012,Company L11,   Web Design  ,16423.0,Referral,Completed
+CID-0013,Company M12,   Web Design  ,13363.0,Organic Search,Stalled
+CID-0014,Company N13,web design,18023.0,,Completed
+CID-0015,Company O14,SEO OPTIMIZATION,10322.0,   Conference  ,Onboarding
+CID-0016,Company P15,   SEO Optimization  ,3685.0,ORGANIC SEARCH,Onboarding
+CID-0017,Company Q16,BRANDING,2769.0,,Stalled
+CID-0018,Company R17,BRANDING,4433.0,   Direct  ,Onboarding
+CID-0019,Company S18,WEB DESIGN,7311.0,Organic Search,Onboarding
+CID-0020,Company T19,branding,7051.0,CONFERENCE,In Progress
+CID-0021,Company U20,seo optimization,8420.0,,Completed
+CID-0022,Company V21,BRANDING,19568.0,Referral,In Progress
+CID-0023,Company W22,,22939.0,,Completed
+CID-0024,Company X23,,21769.0,conference,Onboarding
+CID-0025,Company Y24,PPC Campaigns,8396.0,Referral,In Progress
+CID-0026,Company Z25,Branding,10666.0,   LinkedIn  ,Completed
+CID-0027,Company A26,SOCIAL MEDIA MARKETING,20942.0,,Completed
+CID-0028,Company B27,Web Design,20431.0,Conference,In Progress
+CID-0029,Company C28,SEO Optimization,4747.0,DIRECT,Stalled
+CID-0030,Company D29,PPC Campaigns,2189.0,   Referral  ,Completed
+CID-0031,Company E30,,21118.0,   Conference  ,Onboarding
+CID-0032,Company F31,SOCIAL MEDIA MARKETING,5005.0,   Referral  ,Completed
+CID-0033,Company G32,seo optimization,23042.0,   LinkedIn  ,Onboarding
+CID-0034,Company H33,seo optimization,3899.0,   Direct  ,In Progress
+CID-0035,Company I34,Social Media Marketing,3267.0,linkedin,Completed
+CID-0036,Company J35,WEB DESIGN,19912.0,DIRECT,Onboarding
+CID-0037,Company K36,WEB DESIGN,13394.0,conference,Onboarding
+CID-0038,Company L37,,,DIRECT,In Progress
+CID-0039,Company M38,,5890.0,Organic Search,Completed
+CID-0040,Company N39,SOCIAL MEDIA MARKETING,10838.0,Referral,Completed
+CID-0041,Company O40,social media marketing,16502.0,REFERRAL,In Progress
+CID-0042,Company P41,,,Organic Search,Completed
+CID-0043,Company Q42,SOCIAL MEDIA MARKETING,12627.0,LinkedIn,In Progress
+CID-0044,Company R43,Web Design,10792.0,Organic Search,Completed
+CID-0045,Company S44,   PPC Campaigns  ,12555.0,conference,Stalled
+CID-0046,Company T45,Branding,12253.0,conference,Completed
+CID-0047,Company U46,Web Design,10433.0,   Referral  ,Onboarding
+CID-0048,Company V47,PPC Campaigns,,CONFERENCE,Onboarding
+CID-0049,Company W48,WEB DESIGN,13016.0,Referral,Stalled
+CID-0050,Company X49,,4612.0,ORGANIC SEARCH,Completed
+CID-0051,Company Y50,Social Media Marketing,24619.0,,Onboarding
+CID-0052,Company Z51,,23870.0,   Organic Search  ,Onboarding
+CID-0053,Company A52,SOCIAL MEDIA MARKETING,,Referral,Completed
+CID-0054,Company B53,   Branding  ,19159.0,   Organic Search  ,In Progress
+CID-0055,Company C54,SEO Optimization,14206.0,Organic Search,Completed
+CID-0056,Company D55,WEB DESIGN,10226.0,   LinkedIn  ,In Progress
+CID-0057,Company E56,   Web Design  ,16541.0,   Organic Search  ,Stalled
+CID-0058,Company F57,SEO Optimization,,Conference,Stalled
+CID-0059,Company G58,social media marketing,3585.0,   Referral  ,Onboarding
+CID-0060,Company H59,   Web Design  ,5943.0,   LinkedIn  ,Onboarding
+CID-0061,Company I60,SEO OPTIMIZATION,21457.0,   Direct  ,Onboarding
+CID-0062,Company J61,,3021.0,REFERRAL,In Progress
+CID-0063,Company K62,   PPC Campaigns  ,13653.0,conference,Onboarding
+CID-0064,Company L63,   Social Media Marketing  ,12805.0,REFERRAL,Completed
+CID-0065,Company M64,ppc campaigns,15417.0,   Conference  ,In Progress
+CID-0066,Company N65,SOCIAL MEDIA MARKETING,22227.0,conference,Stalled
+CID-0067,Company O66,SEO OPTIMIZATION,9989.0,DIRECT,In Progress
+CID-0068,Company P67,SOCIAL MEDIA MARKETING,11692.0,REFERRAL,Onboarding
+CID-0069,Company Q68,Social Media Marketing,14990.0,DIRECT,Completed
+CID-0070,Company R69,SEO OPTIMIZATION,8873.0,Direct,Completed
+CID-0071,Company S70,SOCIAL MEDIA MARKETING,7675.0,   Referral  ,Onboarding
+CID-0072,Company T71,web design,,   Organic Search  ,Completed
+CID-0073,Company U72,Branding,6297.0,organic search,In Progress
+CID-0074,Company V73,SEO Optimization,2995.0,DIRECT,In Progress
+CID-0075,Company W74,   Branding  ,13534.0,   LinkedIn  ,Onboarding
+CID-0076,Company X75,SEO Optimization,,DIRECT,Completed
+CID-0077,Company Y76,SEO Optimization,,   Direct  ,Stalled
+CID-0078,Company Z77,ppc campaigns,24823.0,DIRECT,In Progress
+CID-0079,Company A78,PPC CAMPAIGNS,10529.0,   Organic Search  ,In Progress
+CID-0080,Company B79,,19262.0,,In Progress
+CID-0081,Company C80,Branding,,ORGANIC SEARCH,In Progress
+CID-0082,Company D81,seo optimization,23271.0,   Direct  ,Stalled
+CID-0083,Company E82,Social Media Marketing,14185.0,linkedin,Onboarding
+CID-0084,Company F83,Web Design,23243.0,organic search,In Progress
+CID-0085,Company G84,seo optimization,8331.0,   Referral  ,Completed
+CID-0086,Company H85,   Web Design  ,10571.0,REFERRAL,Stalled
+CID-0087,Company I86,   Social Media Marketing  ,,,In Progress
+CID-0088,Company J87,PPC Campaigns,7276.0,conference,Completed
+CID-0089,Company K88,Social Media Marketing,20446.0,direct,In Progress
+CID-0090,Company L89,WEB DESIGN,,,Onboarding
+CID-0091,Company M90,SEO Optimization,18216.0,Direct,Stalled
+CID-0092,Company N91,,10006.0,,Onboarding
+CID-0093,Company O92,   Social Media Marketing  ,4568.0,LinkedIn,Stalled
+CID-0094,Company P93,SEO Optimization,23847.0,   Direct  ,In Progress
+CID-0095,Company Q94,PPC Campaigns,4027.0,REFERRAL,In Progress
+CID-0096,Company R95,ppc campaigns,4695.0,organic search,Stalled
+CID-0097,Company S96,,17422.0,   Direct  ,Completed
+CID-0098,Company T97,,7258.0,Conference,Completed
+CID-0099,Company U98,Social Media Marketing,,organic search,In Progress
+CID-0100,Company V99,SEO OPTIMIZATION,8736.0,organic search,In Progress
+CID-0101,Company W100,SEO Optimization,2391.0,,Onboarding
+CID-0102,Company X101,BRANDING,15986.0,Organic Search,In Progress
+CID-0103,Company Y102,branding,14666.0,organic search,Stalled
+CID-0104,Company Z103,Social Media Marketing,,,Completed
+CID-0105,Company A104,,,REFERRAL,Completed
+CID-0106,Company B105,ppc campaigns,,DIRECT,Onboarding
+CID-0107,Company C106,Branding,21483.0,   Direct  ,Completed
+CID-0108,Company D107,PPC CAMPAIGNS,24662.0,,Completed
+CID-0109,Company E108,Social Media Marketing,10392.0,REFERRAL,Stalled
+CID-0110,Company F109,SEO OPTIMIZATION,15067.0,direct,Completed
+CID-0111,Company G110,seo optimization,17265.0,Organic Search,Onboarding
+CID-0112,Company H111,   Branding  ,21488.0,REFERRAL,Onboarding
+CID-0113,Company I112,,4454.0,Direct,Completed
+CID-0114,Company J113,,13837.0,,In Progress
+CID-0115,Company K114,WEB DESIGN,16039.0,Direct,Completed
+CID-0116,Company L115,,21115.0,,Onboarding
+CID-0117,Company M116,   SEO Optimization  ,12965.0,Direct,Onboarding
+CID-0118,Company N117,   SEO Optimization  ,11762.0,   LinkedIn  ,Stalled
+CID-0119,Company O118,PPC Campaigns,7056.0,direct,Completed
+CID-0120,Company P119,   Branding  ,16948.0,conference,Completed
+CID-0121,Company Q120,Web Design,10110.0,DIRECT,Stalled
+CID-0122,Company R121,   PPC Campaigns  ,15773.0,REFERRAL,Onboarding
+CID-0123,Company S122,ppc campaigns,,   Referral  ,Stalled
+CID-0124,Company T123,Branding,19412.0,linkedin,In Progress
+CID-0125,Company U124,ppc campaigns,2502.0,REFERRAL,Completed
+CID-0126,Company V125,branding,8910.0,ORGANIC SEARCH,Onboarding
+CID-0127,Company W126,   Social Media Marketing  ,14685.0,CONFERENCE,Stalled
+CID-0128,Company X127,BRANDING,22872.0,conference,Onboarding
+CID-0129,Company Y128,web design,2206.0,ORGANIC SEARCH,In Progress
+CID-0130,Company Z129,web design,23518.0,,Completed
+CID-0131,Company A130,branding,24361.0,,Stalled
+CID-0132,Company B131,SOCIAL MEDIA MARKETING,19868.0,Organic Search,Onboarding
+CID-0133,Company C132,SOCIAL MEDIA MARKETING,17934.0,Conference,Completed
+CID-0134,Company D133,web design,,   Direct  ,Completed
+CID-0135,Company E134,SOCIAL MEDIA MARKETING,,conference,Onboarding
+CID-0136,Company F135,PPC CAMPAIGNS,10755.0,CONFERENCE,Completed
+CID-0137,Company G136,,23500.0,,Completed
+CID-0138,Company H137,PPC Campaigns,14383.0,   Organic Search  ,Stalled
+CID-0139,Company I138,web design,24403.0,Conference,Completed
+CID-0140,Company J139,,20141.0,organic search,Stalled
+CID-0141,Company K140,Branding,16820.0,,Completed
+CID-0142,Company L141,   SEO Optimization  ,9574.0,   Organic Search  ,In Progress
+CID-0143,Company M142,   Branding  ,8374.0,CONFERENCE,In Progress
+CID-0144,Company N143,WEB DESIGN,3678.0,Organic Search,Stalled
+CID-0145,Company O144,social media marketing,,,Stalled
+CID-0146,Company P145,BRANDING,23020.0,,In Progress
+CID-0147,Company Q146,   Branding  ,,ORGANIC SEARCH,Completed
+CID-0148,Company R147,,18198.0,   Conference  ,Stalled
+CID-0149,Company S148,seo optimization,11914.0,REFERRAL,Onboarding
+CID-0150,Company T149,   Social Media Marketing  ,,,Completed
+CID-0015,Company O14,,10322.0,conference,Onboarding
+CID-0099,Company U98,Social Media Marketing,24002.0,ORGANIC SEARCH,In Progress
+CID-0076,Company X75,SEO OPTIMIZATION,9629.0,   Direct  ,Completed
+CID-0017,Company Q16,branding,2769.0,,Stalled
+CID-0132,Company B131,,19868.0,,Onboarding
+CID-0057,Company E56,web design,,organic search,Stalled
+CID-0142,Company L141,   SEO Optimization  ,9574.0,Organic Search,In Progress
+CID-0045,Company S44,ppc campaigns,12555.0,   Conference  ,Stalled
+CID-0030,Company D29,ppc campaigns,2189.0,Referral,Completed
+CID-0121,Company Q120,   Web Design  ,10110.0,   Direct  ,Stalled
+CID-0095,Company Q94,PPC Campaigns,4027.0,Referral,In Progress
+CID-0006,Company F5,   SEO Optimization  ,,LinkedIn,In Progress
+CID-0103,Company Y102,,,organic search,Stalled
+CID-0052,Company Z51,   Branding  ,23870.0,organic search,Onboarding
+CID-0079,Company A78,ppc campaigns,,Organic Search,In Progress

@@ -1,0 +1,166 @@
+Client_ID,Company_Name,Service_Type,Project_Budget_USD,Lead_Source,Project_Status
+Cid-0001,Company A0,Web Design,17795,Referral,Onboarding
+Cid-0002,Company B1,Web Design,2860,Conference,Onboarding
+Cid-0003,Company C2,Social Media Marketing,7390,Conference,Stalled
+Cid-0004,Company D3,Seo Optimization,23575,Organic Search,Completed
+Cid-0005,Company E4,Seo Optimization,13964,Conference,Completed
+Cid-0006,Company F5,Seo Optimization,13284,Unknown,In Progress
+Cid-0007,Company G6,Unknown,24118,Direct,Completed
+Cid-0008,Company H7,Branding,8265,Organic Search,In Progress
+Cid-0009,Company I8,Web Design,18850,Organic Search,Completed
+Cid-0010,Company J9,Unknown,6426,Linkedin,Stalled
+Cid-0011,Company K10,Ppc Campaigns,23962,Linkedin,In Progress
+Cid-0012,Company L11,Web Design,16423,Referral,Completed
+Cid-0013,Company M12,Web Design,13363,Organic Search,Stalled
+Cid-0014,Company N13,Web Design,18023,Unknown,Completed
+Cid-0015,Company O14,Seo Optimization,10322,Conference,Onboarding
+Cid-0016,Company P15,Seo Optimization,3685,Organic Search,Onboarding
+Cid-0017,Company Q16,Branding,2769,Unknown,Stalled
+Cid-0018,Company R17,Branding,4433,Direct,Onboarding
+Cid-0019,Company S18,Web Design,7311,Organic Search,Onboarding
+Cid-0020,Company T19,Branding,7051,Conference,In Progress
+Cid-0021,Company U20,Seo Optimization,8420,Unknown,Completed
+Cid-0022,Company V21,Branding,19568,Referral,In Progress
+Cid-0023,Company W22,Unknown,22939,Unknown,Completed
+Cid-0024,Company X23,Unknown,21769,Conference,Onboarding
+Cid-0025,Company Y24,Ppc Campaigns,8396,Referral,In Progress
+Cid-0026,Company Z25,Branding,10666,Linkedin,Completed
+Cid-0027,Company A26,Social Media Marketing,20942,Unknown,Completed
+Cid-0028,Company B27,Web Design,20431,Conference,In Progress
+Cid-0029,Company C28,Seo Optimization,4747,Direct,Stalled
+Cid-0030,Company D29,Ppc Campaigns,2189,Referral,Completed
+Cid-0031,Company E30,Unknown,21118,Conference,Onboarding
+Cid-0032,Company F31,Social Media Marketing,5005,Referral,Completed
+Cid-0033,Company G32,Seo Optimization,23042,Linkedin,Onboarding
+Cid-0034,Company H33,Seo Optimization,3899,Direct,In Progress
+Cid-0035,Company I34,Social Media Marketing,3267,Linkedin,Completed
+Cid-0036,Company J35,Web Design,19912,Direct,Onboarding
+Cid-0037,Company K36,Web Design,13394,Conference,Onboarding
+Cid-0038,Company L37,Unknown,12990.5,Direct,In Progress
+Cid-0039,Company M38,Unknown,5890,Organic Search,Completed
+Cid-0040,Company N39,Social Media Marketing,10838,Referral,Completed
+Cid-0041,Company O40,Social Media Marketing,16502,Referral,In Progress
+Cid-0042,Company P41,Unknown,12990.5,Organic Search,Completed
+Cid-0043,Company Q42,Social Media Marketing,12627,Linkedin,In Progress
+Cid-0044,Company R43,Web Design,10792,Organic Search,Completed
+Cid-0045,Company S44,Ppc Campaigns,12555,Conference,Stalled
+Cid-0046,Company T45,Branding,12253,Conference,Completed
+Cid-0047,Company U46,Web Design,10433,Referral,Onboarding
+Cid-0048,Company V47,Ppc Campaigns,12990.5,Conference,Onboarding
+Cid-0049,Company W48,Web Design,13016,Referral,Stalled
+Cid-0050,Company X49,Unknown,4612,Organic Search,Completed
+Cid-0051,Company Y50,Social Media Marketing,24619,Unknown,Onboarding
+Cid-0052,Company Z51,Unknown,23870,Organic Search,Onboarding
+Cid-0053,Company A52,Social Media Marketing,12990.5,Referral,Completed
+Cid-0054,Company B53,Branding,19159,Organic Search,In Progress
+Cid-0055,Company C54,Seo Optimization,14206,Organic Search,Completed
+Cid-0056,Company D55,Web Design,10226,Linkedin,In Progress
+Cid-0057,Company E56,Web Design,16541,Organic Search,Stalled
+Cid-0058,Company F57,Seo Optimization,12990.5,Conference,Stalled
+Cid-0059,Company G58,Social Media Marketing,3585,Referral,Onboarding
+Cid-0060,Company H59,Web Design,5943,Linkedin,Onboarding
+Cid-0061,Company I60,Seo Optimization,21457,Direct,Onboarding
+Cid-0062,Company J61,Unknown,3021,Referral,In Progress
+Cid-0063,Company K62,Ppc Campaigns,13653,Conference,Onboarding
+Cid-0064,Company L63,Social Media Marketing,12805,Referral,Completed
+Cid-0065,Company M64,Ppc Campaigns,15417,Conference,In Progress
+Cid-0066,Company N65,Social Media Marketing,22227,Conference,Stalled
+Cid-0067,Company O66,Seo Optimization,9989,Direct,In Progress
+Cid-0068,Company P67,Social Media Marketing,11692,Referral,Onboarding
+Cid-0069,Company Q68,Social Media Marketing,14990,Direct,Completed
+Cid-0070,Company R69,Seo Optimization,8873,Direct,Completed
+Cid-0071,Company S70,Social Media Marketing,7675,Referral,Onboarding
+Cid-0072,Company T71,Web Design,12990.5,Organic Search,Completed
+Cid-0073,Company U72,Branding,6297,Organic Search,In Progress
+Cid-0074,Company V73,Seo Optimization,2995,Direct,In Progress
+Cid-0075,Company W74,Branding,13534,Linkedin,Onboarding
+Cid-0076,Company X75,Seo Optimization,12990.5,Direct,Completed
+Cid-0077,Company Y76,Seo Optimization,12990.5,Direct,Stalled
+Cid-0078,Company Z77,Ppc Campaigns,24823,Direct,In Progress
+Cid-0079,Company A78,Ppc Campaigns,10529,Organic Search,In Progress
+Cid-0080,Company B79,Unknown,19262,Unknown,In Progress
+Cid-0081,Company C80,Branding,12990.5,Organic Search,In Progress
+Cid-0082,Company D81,Seo Optimization,23271,Direct,Stalled
+Cid-0083,Company E82,Social Media Marketing,14185,Linkedin,Onboarding
+Cid-0084,Company F83,Web Design,23243,Organic Search,In Progress
+Cid-0085,Company G84,Seo Optimization,8331,Referral,Completed
+Cid-0086,Company H85,Web Design,10571,Referral,Stalled
+Cid-0087,Company I86,Social Media Marketing,12990.5,Unknown,In Progress
+Cid-0088,Company J87,Ppc Campaigns,7276,Conference,Completed
+Cid-0089,Company K88,Social Media Marketing,20446,Direct,In Progress
+Cid-0090,Company L89,Web Design,12990.5,Unknown,Onboarding
+Cid-0091,Company M90,Seo Optimization,18216,Direct,Stalled
+Cid-0092,Company N91,Unknown,10006,Unknown,Onboarding
+Cid-0093,Company O92,Social Media Marketing,4568,Linkedin,Stalled
+Cid-0094,Company P93,Seo Optimization,23847,Direct,In Progress
+Cid-0095,Company Q94,Ppc Campaigns,4027,Referral,In Progress
+Cid-0096,Company R95,Ppc Campaigns,4695,Organic Search,Stalled
+Cid-0097,Company S96,Unknown,17422,Direct,Completed
+Cid-0098,Company T97,Unknown,7258,Conference,Completed
+Cid-0099,Company U98,Social Media Marketing,12990.5,Organic Search,In Progress
+Cid-0100,Company V99,Seo Optimization,8736,Organic Search,In Progress
+Cid-0101,Company W100,Seo Optimization,2391,Unknown,Onboarding
+Cid-0102,Company X101,Branding,15986,Organic Search,In Progress
+Cid-0103,Company Y102,Branding,14666,Organic Search,Stalled
+Cid-0104,Company Z103,Social Media Marketing,12990.5,Unknown,Completed
+Cid-0105,Company A104,Unknown,12990.5,Referral,Completed
+Cid-0106,Company B105,Ppc Campaigns,12990.5,Direct,Onboarding
+Cid-0107,Company C106,Branding,21483,Direct,Completed
+Cid-0108,Company D107,Ppc Campaigns,24662,Unknown,Completed
+Cid-0109,Company E108,Social Media Marketing,10392,Referral,Stalled
+Cid-0110,Company F109,Seo Optimization,15067,Direct,Completed
+Cid-0111,Company G110,Seo Optimization,17265,Organic Search,Onboarding
+Cid-0112,Company H111,Branding,21488,Referral,Onboarding
+Cid-0113,Company I112,Unknown,4454,Direct,Completed
+Cid-0114,Company J113,Unknown,13837,Unknown,In Progress
+Cid-0115,Company K114,Web Design,16039,Direct,Completed
+Cid-0116,Company L115,Unknown,21115,Unknown,Onboarding
+Cid-0117,Company M116,Seo Optimization,12965,Direct,Onboarding
+Cid-0118,Company N117,Seo Optimization,11762,Linkedin,Stalled
+Cid-0119,Company O118,Ppc Campaigns,7056,Direct,Completed
+Cid-0120,Company P119,Branding,16948,Conference,Completed
+Cid-0121,Company Q120,Web Design,10110,Direct,Stalled
+Cid-0122,Company R121,Ppc Campaigns,15773,Referral,Onboarding
+Cid-0123,Company S122,Ppc Campaigns,12990.5,Referral,Stalled
+Cid-0124,Company T123,Branding,19412,Linkedin,In Progress
+Cid-0125,Company U124,Ppc Campaigns,2502,Referral,Completed
+Cid-0126,Company V125,Branding,8910,Organic Search,Onboarding
+Cid-0127,Company W126,Social Media Marketing,14685,Conference,Stalled
+Cid-0128,Company X127,Branding,22872,Conference,Onboarding
+Cid-0129,Company Y128,Web Design,2206,Organic Search,In Progress
+Cid-0130,Company Z129,Web Design,23518,Unknown,Completed
+Cid-0131,Company A130,Branding,24361,Unknown,Stalled
+Cid-0132,Company B131,Social Media Marketing,19868,Organic Search,Onboarding
+Cid-0133,Company C132,Social Media Marketing,17934,Conference,Completed
+Cid-0134,Company D133,Web Design,12990.5,Direct,Completed
+Cid-0135,Company E134,Social Media Marketing,12990.5,Conference,Onboarding
+Cid-0136,Company F135,Ppc Campaigns,10755,Conference,Completed
+Cid-0137,Company G136,Unknown,23500,Unknown,Completed
+Cid-0138,Company H137,Ppc Campaigns,14383,Organic Search,Stalled
+Cid-0139,Company I138,Web Design,24403,Conference,Completed
+Cid-0140,Company J139,Unknown,20141,Organic Search,Stalled
+Cid-0141,Company K140,Branding,16820,Unknown,Completed
+Cid-0142,Company L141,Seo Optimization,9574,Organic Search,In Progress
+Cid-0143,Company M142,Branding,8374,Conference,In Progress
+Cid-0144,Company N143,Web Design,3678,Organic Search,Stalled
+Cid-0145,Company O144,Social Media Marketing,12990.5,Unknown,Stalled
+Cid-0146,Company P145,Branding,23020,Unknown,In Progress
+Cid-0147,Company Q146,Branding,12990.5,Organic Search,Completed
+Cid-0148,Company R147,Unknown,18198,Conference,Stalled
+Cid-0149,Company S148,Seo Optimization,11914,Referral,Onboarding
+Cid-0150,Company T149,Social Media Marketing,12990.5,Unknown,Completed
+Cid-0015,Company O14,Unknown,10322,Conference,Onboarding
+Cid-0099,Company U98,Social Media Marketing,24002,Organic Search,In Progress
+Cid-0076,Company X75,Seo Optimization,9629,Direct,Completed
+Cid-0017,Company Q16,Branding,2769,Unknown,Stalled
+Cid-0132,Company B131,Unknown,19868,Unknown,Onboarding
+Cid-0057,Company E56,Web Design,12990.5,Organic Search,Stalled
+Cid-0142,Company L141,Seo Optimization,9574,Organic Search,In Progress
+Cid-0045,Company S44,Ppc Campaigns,12555,Conference,Stalled
+Cid-0030,Company D29,Ppc Campaigns,2189,Referral,Completed
+Cid-0121,Company Q120,Web Design,10110,Direct,Stalled
+Cid-0095,Company Q94,Ppc Campaigns,4027,Referral,In Progress
+Cid-0006,Company F5,Seo Optimization,12990.5,Linkedin,In Progress
+Cid-0103,Company Y102,Unknown,12990.5,Organic Search,Stalled
+Cid-0052,Company Z51,Branding,23870,Organic Search,Onboarding
+Cid-0079,Company A78,Ppc Campaigns,12990.5,Organic Search,In Progress
